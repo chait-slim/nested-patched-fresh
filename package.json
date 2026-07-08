@@ -13,7 +13,7 @@
   },
   "overrides": {
     "@genql/cli": {
-      "undici": "https://npm.aikido.io/REDRACTED/undici@5.29.0-tuxcare.1"
+      "undici": "https://npm.aikido.io/5d31abe78fd05d20fa3c/undici@5.29.0-tuxcare.1"
     }
   }
 }
