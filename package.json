@@ -9,10 +9,16 @@
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1"
     },
-        "dependencies": {
-        "axios-retry": "4.5.0"
+    "dependencies": {
+        "axios-retry": "4.5.0",
+	"@rudderstack/rudder-sdk-node": "2.1.4"
     },
     "overrides": {
-        "axios": "https://npm.aikido.io/5d31abe78fd05d20fa3c/axios@1.8.4-aikido.7"
+        "axios-retry": {
+            "axios": "https://npm.aikido.io/5d31abe78fd05d20fa3c/axios@1.8.4-aikido.7"
+        },
+	"@rudderstack/rudder-sdk-node": {
+            "axios": "https://npm.aikido.io/5d31abe78fd05d20fa3c/axios@1.8.3-aikido.5"
+        }
     }
 }
